@@ -1,0 +1,13 @@
+PySide6>=6.9
+opencv-python>=5.0
+numpy>=2.3
+mediapipe>=0.10
+Pillow>=12.0
+mysql-connector-python>=9.7
+pywin32>=311
+
+# 注意: 运行时还需要:
+# 1. pose_landmarker_lite.task (MediaPipe姿态检测模型, 已下载到项目目录)
+# 2. MySQL Server (localhost, 数据库highknee_coach, 用户root)
+# 3. FFmpeg (路径见 .ffmpeg_installed)
+# 4. SimHei字体 (simhei.ttf) 用于视频中文文字叠加

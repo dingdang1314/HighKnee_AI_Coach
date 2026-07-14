@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python main.py)",
+      "Bash(python -c \"import PySide6; print\\(PySide6.__path__\\)\")",
+      "Bash(python -c \"import os; p='c:/xiaoyang/appp/anaconda/a3/Lib/site-packages/PySide6'; [print\\(f\\) for f in sorted\\(os.listdir\\(p\\)\\) if 'Multi' in f or 'multi' in f]\")",
+      "Bash(python *)",
+      "Bash(conda install *)",
+      "Bash(pip uninstall *)",
+      "Bash(echo \"Exit code: $?\")",
+      "Bash(mysql --version)",
+      "Bash(mysqld --version)",
+      "Bash(winget --version)",
+      "Bash(choco --version)",
+      "Bash(cmd /c \"winget search MySQL --source winget 2>&1\")",
+      "Bash(cmd /c \"winget search MySQL 2>&1\")",
+      "Bash(winget search *)",
+      "Bash(conda search *)",
+      "Bash(docker --version)",
+      "Bash(powershell -Command \"winget install --id Oracle.MySQL --accept-source-agreements --accept-package-agreements 2>&1\" 2>&1)",
+      "Bash(curl *)",
+      "Bash(mysql *)",
+      "Bash(echo \"Exit: $?\")"
+    ]
+  }
+}
